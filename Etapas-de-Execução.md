@@ -178,7 +178,7 @@ Este projeto foi executado em 16 etapas manuais, cada uma criando um conjunto de
 
 **Por que esta etapa vem depois da inicialização?** Sem os schedules padrão na ConfigTable (criados na Etapa 13), o scheduler não saberia o que `stopped` significa — a instância ficaria na tabela ResourceRegistry sem nenhuma ação sendo tomada.
 
-**O que os logs provam:** a linha `action_taken: Started` / `action_taken: None` nos logs do CloudWatch confirma que o scheduler avaliou a instância, tomou uma decisão e agiu — fechando o ciclo de ponta a ponta.
+**O que os logs provam:** a linha `action_taken: Started` / `action_taken: stopped` nos logs do CloudWatch confirma que o scheduler avaliou a instância, tomou uma decisão e agiu — fechando o ciclo de ponta a ponta.
 
 **Serviços:** Amazon EC2, AWS Lambda, Amazon DynamoDB, Amazon EventBridge, Amazon CloudWatch
 
